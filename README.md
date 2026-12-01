@@ -1,8 +1,8 @@
 # Galleria Vento
 
-Galleria del vento con ESP8266 D1 mini e dashboard web locale. Il progetto prevede quattro ventole, filetti fluidi, due valvole per l'ala e una striscia LED.
+Galleria del vento con Freenove ESP32-WROOM e dashboard web locale. Il progetto controlla quattro ventole, i filetti fluidi e due valvole per il flusso sull'ala.
 
-**Stato attuale: simulazione.** L'ESP ospita la dashboard e simula i comandi. Non pilota pin, relè, motori, valvole o coil. Non collegare carichi alla scheda per questa prova.
+**Stato attuale:** sono disponibili sia una build di simulazione sia una build di prova con uscite fisiche abilitate. Verifica l'ambiente scelto prima di caricare il firmware: la build per le prove può comandare i componenti collegati.
 
 ## Progetti e documenti
 
@@ -21,9 +21,9 @@ Galleria del vento con ESP8266 D1 mini e dashboard web locale. Il progetto preve
 
 ## Freenove ESP32-WROOM
 
-La nuova [mappa pin e guida ESP32](docs/mappa-pin-esp32.md) descrive la build `freenove_esp32_simulazione`. Rimane una simulazione senza uscite reali. Le istruzioni qui sotto descrivono anche la precedente D1 mini ESP8266.
+La [mappa pin e guida ESP32](docs/mappa-pin-esp32.md) descrive la build `freenove_esp32_simulazione`, senza uscite reali. L'ambiente `freenove_esp32_sequenza_banco` abilita le uscite per le prove. Le istruzioni immediatamente sotto sono quelle storiche per la precedente D1 mini ESP8266.
 
-## Caricare e accedere
+## Caricare e accedere: istruzioni storiche ESP8266
 
 ### Cosa serve
 
