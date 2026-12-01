@@ -1,5 +1,7 @@
 # Galleria Vento
 
+![Anteprima della dashboard Active Flow Control Bench](media/DASHBOARD.png)
+
 Galleria del vento con Freenove ESP32-WROOM e dashboard web locale. Il progetto controlla quattro ventole, i filetti fluidi e due valvole per il flusso sull'ala.
 
 **Stato attuale:** sono disponibili sia una build di simulazione sia una build di prova con uscite fisiche abilitate. Verifica l'ambiente scelto prima di caricare il firmware: la build per le prove può comandare i componenti collegati.
